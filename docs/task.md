@@ -1,0 +1,37 @@
+# Lista de Tareas - Refactorización Aerolínea API
+
+- `[x]` Configuración base y actualización de dependencias
+    - `[x]` Actualizar [pom.xml](file:///home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/pom.xml) con JWT, Validation, Security y Lombok
+    - `[x]` Crear [application.yml](file:///home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/src/main/resources/application.yml) con JWT y base de datos, eliminar properties viejo
+- `[x]` Enums y Clases de Entidad
+    - `[x]` Crear Enums del sistema
+    - `[x]` Crear entidad abstracta `Usuario`
+    - `[x]` Crear entidad `Cliente`
+    - `[x]` Crear entidad `Trabajador`
+    - `[x]` Crear entidad `Pasajero`
+    - `[x]` Crear entidad `Vuelo`
+    - `[x]` Crear entidad `Reserva`
+- `[x]` Repositorios JPA
+    - `[x]` Crear repositorios para todas las entidades
+- `[x]` DTOs e Interfaces Mapper
+    - `[x]` Crear DTOs de Request (con validación Jakarta) y Response
+    - `[x]` Crear mappers manuales o funcionales eficientes
+- `[x]` Manejo de Excepciones y Errores
+    - `[x]` Crear excepciones personalizadas
+    - `[x]` Crear `GlobalExceptionHandler` y formatear salida de error JSON
+- `[x]` Configuración de Seguridad y JWT
+    - `[x]` Crear `JwtService` and `JwtAuthenticationFilter`
+    - `[x]` Configurar `CustomUserDetailsService`
+    - `[x]` Configurar `SecurityConfig` (Stateless, BCrypt, CORS, CSRF, Rutas)
+- `[x]` Servicios de Negocio (Interfaces e Impls)
+    - `[x]` Implementar lógica de negocio para Vuelo
+    - `[x]` Implementar lógica de negocio para Pasajero
+    - `[x]` Implementar lógica de negocio para Cliente y Trabajador
+    - `[x]` Implementar lógica de negocio para Reserva (con lógica de negocio asíncrona)
+    - `[x]` Implementar lógica de autenticación (AuthService)
+- `[x]` Controladores REST y Swagger OpenAPI
+    - `[x]` Configurar Swagger/OpenAPI con ejemplos
+    - `[x]` Implementar controladores para Auth, Vuelos, Pasajeros, Reservas, Clientes y Trabajadores
+- `[x]` Verificación y Pruebas
+    - `[x]` Crear pruebas de integración/unitarias base
+    - `[x]` Compilar y ejecutar pruebas (`mvn clean test`)
