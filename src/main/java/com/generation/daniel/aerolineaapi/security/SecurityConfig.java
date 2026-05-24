@@ -56,6 +56,17 @@ public class SecurityConfig {
                 .requestMatchers(HttpMethod.PUT, "/vuelos/**").hasAnyRole("ADMIN", "OPERADOR", "GERENTE")
                 .requestMatchers(HttpMethod.DELETE, "/vuelos/**").hasRole("ADMIN")
                 
+                // Aviones y Tipos de Aviones
+                .requestMatchers(HttpMethod.GET, "/aviones/**").authenticated()
+                .requestMatchers(HttpMethod.POST, "/aviones/**").hasAnyRole("ADMIN", "OPERADOR", "GERENTE")
+                .requestMatchers(HttpMethod.PUT, "/aviones/**").hasAnyRole("ADMIN", "OPERADOR", "GERENTE")
+                .requestMatchers(HttpMethod.DELETE, "/aviones/**").hasRole("ADMIN")
+                
+                .requestMatchers(HttpMethod.GET, "/tipos-aviones/**").authenticated()
+                .requestMatchers(HttpMethod.POST, "/tipos-aviones/**").hasAnyRole("ADMIN", "OPERADOR", "GERENTE")
+                .requestMatchers(HttpMethod.PUT, "/tipos-aviones/**").hasAnyRole("ADMIN", "OPERADOR", "GERENTE")
+                .requestMatchers(HttpMethod.DELETE, "/tipos-aviones/**").hasRole("ADMIN")
+                
                 // Trabajadores: Gestión exclusiva del ADMIN
                 .requestMatchers("/trabajadores/**").hasRole("ADMIN")
                 

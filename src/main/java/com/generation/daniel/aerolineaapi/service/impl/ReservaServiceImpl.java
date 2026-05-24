@@ -14,6 +14,9 @@ import com.generation.daniel.aerolineaapi.repository.PasajeroRepository;
 import com.generation.daniel.aerolineaapi.repository.ReservaRepository;
 import com.generation.daniel.aerolineaapi.repository.VueloRepository;
 import com.generation.daniel.aerolineaapi.service.ReservaService;
+import com.generation.daniel.aerolineaapi.entity.Asiento;
+import com.generation.daniel.aerolineaapi.repository.AsientoRepository;
+import com.generation.daniel.aerolineaapi.exception.ConflictException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -36,6 +39,7 @@ public class ReservaServiceImpl implements ReservaService {
     private final ReservaRepository reservaRepository;
     private final PasajeroRepository pasajeroRepository;
     private final VueloRepository vueloRepository;
+    private final AsientoRepository asientoRepository;
     private final ReservaMapper reservaMapper;
     private final Executor taskExecutor;
 
@@ -44,12 +48,14 @@ public class ReservaServiceImpl implements ReservaService {
         ReservaRepository reservaRepository,
         PasajeroRepository pasajeroRepository,
         VueloRepository vueloRepository,
+        AsientoRepository asientoRepository,
         ReservaMapper reservaMapper,
         @Qualifier("taskExecutor") Executor taskExecutor
     ) {
         this.reservaRepository = reservaRepository;
         this.pasajeroRepository = pasajeroRepository;
         this.vueloRepository = vueloRepository;
+        this.asientoRepository = asientoRepository;
         this.reservaMapper = reservaMapper;
         this.taskExecutor = taskExecutor;
     }
@@ -80,17 +86,36 @@ public class ReservaServiceImpl implements ReservaService {
         Pasajero pasajero = pasajeroRepository.findById(request.pasajeroId())
             .orElseThrow(() -> new ResourceNotFoundException("Pasajero no encontrado con ID: " + request.pasajeroId()));
         
-        Vuelo vuelo = vueloRepository.findById(request.vueloId())
+        // Bloqueo pesimista en base de datos para evitar solapamientos concurrentes
+        Vuelo vuelo = vueloRepository.findByIdWithLock(request.vueloId())
             .orElseThrow(() -> new ResourceNotFoundException("Vuelo no encontrado con ID: " + request.vueloId()));
 
         if (vuelo.getEstado() == EstadoVuelo.CANCELADO) {
             throw new BadRequestException("No se pueden realizar reservas para un vuelo cancelado");
         }
 
-        Reserva reserva = reservaMapper.toEntity(request, pasajero, vuelo);
+        Asiento asiento = asientoRepository.findById(request.asientoId())
+            .orElseThrow(() -> new ResourceNotFoundException("Asiento no encontrado con ID: " + request.asientoId()));
+
+        // Validar que el asiento pertenezca al avión del vuelo
+        if (vuelo.getAvion() == null || asiento.getAvion() == null ||
+            !vuelo.getAvion().getId().equals(asiento.getAvion().getId())) {
+            throw new BadRequestException("El asiento seleccionado no pertenece al avión de este vuelo");
+        }
+
+        // Validar disponibilidad frente a otras reservas (activas o pendientes no expiradas)
+        List<EstadoReserva> estadosActivos = List.of(EstadoReserva.PENDIENTE, EstadoReserva.CONFIRMADA);
+        LocalDateTime now = LocalDateTime.now();
+        if (reservaRepository.isAsientoOcupado(vuelo.getId(), asiento.getId(), estadosActivos, now)) {
+            throw new ConflictException("El asiento " + asiento.getNumeroAsiento() + " ya está ocupado o en proceso de reserva para este vuelo");
+        }
+
+        Reserva reserva = reservaMapper.toEntity(request, pasajero, vuelo, asiento);
         reserva.setEstadoReserva(EstadoReserva.PENDIENTE);
         reserva.setCodigoReserva(generateUniqueBookingCode());
         reserva.setFechaReserva(LocalDateTime.now());
+        // Establecer fecha de expiración de 10 minutos (tiempo de proceso de reserva)
+        reserva.setFechaExpiracion(LocalDateTime.now().plusMinutes(10));
 
         Reserva guardada = reservaRepository.save(reserva);
         log.info("Reserva guardada con ID: {} y código: {}", guardada.getId(), guardada.getCodigoReserva());
@@ -142,6 +167,7 @@ public class ReservaServiceImpl implements ReservaService {
         Reserva reserva = reservaRepository.findById(id)
             .orElseThrow(() -> new ResourceNotFoundException("Reserva no encontrada con ID: " + id));
         reserva.setEstadoReserva(EstadoReserva.CONFIRMADA);
+        reserva.setFechaExpiracion(null); // Consolidar permanentemente, quitando el límite de tiempo
         return reservaMapper.toResponse(reservaRepository.save(reserva));
     }
 
@@ -152,6 +178,7 @@ public class ReservaServiceImpl implements ReservaService {
         Reserva reserva = reservaRepository.findById(id)
             .orElseThrow(() -> new ResourceNotFoundException("Reserva no encontrada con ID: " + id));
         reserva.setEstadoReserva(EstadoReserva.CANCELADA);
+        reserva.setFechaExpiracion(null); // Quitar expiración al cancelar
         return reservaMapper.toResponse(reservaRepository.save(reserva));
     }
 
@@ -165,6 +192,7 @@ public class ReservaServiceImpl implements ReservaService {
                 Reserva res = reservaRepository.findById(reservaId).orElse(null);
                 if (res != null && res.getEstadoReserva() == EstadoReserva.PENDIENTE) {
                     res.setEstadoReserva(EstadoReserva.CONFIRMADA);
+                    res.setFechaExpiracion(null); // Consolidar permanentemente en hilo asíncrono
                     resreservaRepositorySave(res);
                     log.info("HILO ASÍNCRONO [{}]: Cobro procesado y reserva ID: {} confirmada exitosamente", Thread.currentThread().getName(), reservaId);
                     

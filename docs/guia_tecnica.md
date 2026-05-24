@@ -12,6 +12,7 @@ Este documento proporciona una explicación profunda de los patrones de diseño,
 5. [Concurrencia y Procesamiento Asíncrono Seguro](#5-concurrencia-y-procesamiento-asíncrono-seguro)
 6. [Validaciones en Capa de Entrada (Jakarta Validation)](#6-validaciones-en-capa-de-entrada-jakarta-validation)
 7. [Manejo Global de Errores y Excepciones](#7-manejo-global-de-errores-y-excepciones)
+8. [Selección de Asientos, Concurrencia Pesimista y Expiración por Timeout](#8-selección-de-asientos-concurrencia-pesimista-y-expiración-por-timeout)
 
 ---
 
@@ -365,3 +366,64 @@ Y si intenta crear un vuelo con campos vacíos, recibe:
 }
 ```
 Esto le permite al frontend procesar el error programáticamente y mostrar alertas sumamente claras al usuario final.
+
+---
+
+## 8. Selección de Asientos, Concurrencia Pesimista y Expiración por Timeout
+
+Para brindar soporte al pasajero en la selección de asientos y garantizar la integridad referencial y de negocio frente a múltiples peticiones concurrentes, se ha diseñado un ciclo de vida robusto para la retención y asignación de asientos.
+
+### 1. Bloqueo de Asientos para Evitar Solapamientos concurrentes (Condición de Carrera)
+
+Cuando múltiples usuarios intentan apartar el **mismo asiento** en el **mismo vuelo** en el mismo milisegundo, existe el riesgo de que ambos vean el asiento como "libre" y la base de datos acepte ambas reservas (solapamiento).
+Para evitar esto, aplicamos un **Bloqueo Pesimista de Escritura** (`PESSIMISTIC_WRITE`) a nivel de base de datos sobre la entidad `Vuelo` antes de validar la disponibilidad del asiento:
+
+```java
+@Lock(LockModeType.PESSIMISTIC_WRITE)
+@Query("SELECT v FROM Vuelo v WHERE v.id = :id")
+Optional<Vuelo> findByIdWithLock(@Param("id") Long id);
+```
+
+#### Flujo de la Transacción en `ReservaServiceImpl.save()`:
+1. Se abre una transacción base.
+2. Se solicita el vuelo con `vueloRepository.findByIdWithLock(request.vueloId())`. Esto genera un `SELECT ... FOR UPDATE` en SQL, bloqueando ese registro de vuelo para cualquier otra transacción concurrente.
+3. Se verifica si el asiento está ocupado mediante el método `isAsientoOcupado(...)`.
+4. Si está disponible, se guarda la reserva en estado `PENDIENTE`.
+5. Se confirma la transacción (Commit), lo cual libera el bloqueo en la fila del vuelo y permite que otras peticiones evalúen sus propios asientos.
+Esto garantiza un orden secuencial (serializable) estricto de asignación para cada vuelo, eliminando por completo condiciones de carrera y sobre-ventas.
+
+### 2. Tiempo Límite de Proceso de Reserva (Timeout de Checkout)
+
+Para evitar que un asiento quede indefinidamente bloqueado si el usuario abandona la pasarela de pagos o cierra su navegador, implementamos un mecanismo de expiración por tiempo (Timeout):
+* Al guardar la reserva en estado `PENDIENTE`, se establece el campo `fechaExpiracion` a exactamente **10 minutos en el futuro** (`LocalDateTime.now().plusMinutes(10)`).
+* La consulta de disponibilidad `isAsientoOcupado(...)` considera que un asiento está ocupado solo si la reserva está activa (`PENDIENTE` o `CONFIRMADA`) y la `fechaExpiracion` es futura o nula:
+  ```sql
+  SELECT COUNT(r) > 0 FROM Reserva r 
+  WHERE r.vuelo.id = :vueloId AND r.asiento.id = :asientoId 
+    AND r.estadoReserva IN :estados 
+    AND (r.fechaExpiracion IS NULL OR r.fechaExpiracion > :now)
+  ```
+* Si pasan los 10 minutos sin realizar el pago, el asiento queda libre automáticamente para que otros pasajeros puedan seleccionarlo.
+
+### 3. Liberación Programada en Segundo Plano (Scheduler)
+
+Además de liberar el asiento automáticamente para nuevas búsquedas, un programador periódico (`ReservaScheduler`) se ejecuta cada 60 segundos buscando reservas pendientes expiradas y actualizándolas formalmente en la base de datos a estado `CANCELADA`:
+
+```java
+@Scheduled(fixedRate = 60000)
+@Transactional
+public void liberarReservasExpiradas() {
+    LocalDateTime now = LocalDateTime.now();
+    List<Reserva> expiradas = reservaRepository.findByEstadoReservaAndFechaExpiracionBefore(
+        EstadoReserva.PENDIENTE, 
+        now
+    );
+    for (Reserva reserva : expiradas) {
+        reserva.setEstadoReserva(EstadoReserva.CANCELADA);
+        reserva.setFechaExpiracion(null);
+        reservaRepository.save(reserva);
+    }
+}
+```
+
+Este esquema de tres capas (Locking Pesimista -> Expiración en Query -> Sweep del Scheduler) provee una solución industrial para sistemas de reservas de alta concurrencia.

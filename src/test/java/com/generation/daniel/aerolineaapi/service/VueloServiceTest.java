@@ -6,6 +6,8 @@ import com.generation.daniel.aerolineaapi.entity.Vuelo;
 import com.generation.daniel.aerolineaapi.enums.EstadoVuelo;
 import com.generation.daniel.aerolineaapi.exception.ResourceNotFoundException;
 import com.generation.daniel.aerolineaapi.mapper.VueloMapper;
+import com.generation.daniel.aerolineaapi.mapper.AvionMapper;
+import com.generation.daniel.aerolineaapi.mapper.TipoAvionMapper;
 import com.generation.daniel.aerolineaapi.repository.VueloRepository;
 import com.generation.daniel.aerolineaapi.service.impl.VueloServiceImpl;
 import org.junit.jupiter.api.BeforeEach;
@@ -32,7 +34,7 @@ class VueloServiceTest {
     private VueloRepository vueloRepository;
 
     @Spy
-    private VueloMapper vueloMapper = new VueloMapper();
+    private VueloMapper vueloMapper = new VueloMapper(new AvionMapper(new TipoAvionMapper()));
 
     @InjectMocks
     private VueloServiceImpl vueloService;
@@ -56,7 +58,8 @@ class VueloServiceTest {
             "Bogotá (BOG)",
             "Miami (MIA)",
             flightTime,
-            EstadoVuelo.PROGRAMADO
+            EstadoVuelo.PROGRAMADO,
+            1L
         );
     }
 
@@ -126,7 +129,8 @@ class VueloServiceTest {
             "Bogotá (BOG)",
             "Madrid (MAD)",
             flightTime,
-            EstadoVuelo.EN_VUELO
+            EstadoVuelo.EN_VUELO,
+            1L
         );
 
         // When

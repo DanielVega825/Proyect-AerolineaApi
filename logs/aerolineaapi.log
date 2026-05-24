@@ -1,20 +1,20 @@
-2026-05-20T21:52:58.344-05:00  INFO 98013 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Starting AerolineaapiApplicationTests using Java 21.0.10 with PID 98013 (started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
-2026-05-20T21:52:58.346-05:00 DEBUG 98013 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Running with Spring Boot v4.0.6, Spring v7.0.7
-2026-05-20T21:52:58.350-05:00  INFO 98013 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : No active profile set, falling back to 1 default profile: "default"
-2026-05-20T21:53:00.459-05:00  INFO 98013 --- [aerolineaapi] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-05-20T21:53:00.609-05:00  INFO 98013 --- [aerolineaapi] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 132 ms. Found 6 JPA repository interfaces.
-2026-05-20T21:53:01.930-05:00  INFO 98013 --- [aerolineaapi] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-05-20T21:53:02.052-05:00  INFO 98013 --- [aerolineaapi] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
-2026-05-20T21:53:03.082-05:00  INFO 98013 --- [aerolineaapi] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-05-20T21:53:03.136-05:00  INFO 98013 --- [aerolineaapi] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-05-20T21:53:03.801-05:00  INFO 98013 --- [aerolineaapi] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4a7c72af
-2026-05-20T21:53:03.804-05:00  INFO 98013 --- [aerolineaapi] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-05-20T21:53:03.875-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-05-20T21:53:03.951-05:00  INFO 98013 --- [aerolineaapi] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-05-21T08:30:06.656-05:00  INFO 16221 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Starting AerolineaapiApplicationTests using Java 21.0.10 with PID 16221 (started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
+2026-05-21T08:30:06.671-05:00 DEBUG 16221 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-21T08:30:06.676-05:00  INFO 16221 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T08:30:09.291-05:00  INFO 16221 --- [aerolineaapi] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T08:30:09.511-05:00  INFO 16221 --- [aerolineaapi] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 203 ms. Found 9 JPA repository interfaces.
+2026-05-21T08:30:11.075-05:00  INFO 16221 --- [aerolineaapi] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-21T08:30:11.229-05:00  INFO 16221 --- [aerolineaapi] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-21T08:30:11.806-05:00  INFO 16221 --- [aerolineaapi] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T08:30:11.892-05:00  INFO 16221 --- [aerolineaapi] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-21T08:30:12.771-05:00  INFO 16221 --- [aerolineaapi] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1d4b0a07
+2026-05-21T08:30:12.774-05:00  INFO 16221 --- [aerolineaapi] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-21T08:30:12.858-05:00  WARN 16221 --- [aerolineaapi] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T08:30:12.921-05:00  INFO 16221 --- [aerolineaapi] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
 	Database driver: PostgreSQL JDBC Driver
 	Database dialect: PostgreSQLDialect
-	Database version: 18.3
+	Database version: 18.4
 	Default catalog/schema: aerolineaapi/public
 	Autocommit mode: undefined/unknown
 	Isolation level: READ_COMMITTED [default READ_COMMITTED]
@@ -22,44 +22,41 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-05-20T21:53:06.289-05:00  INFO 98013 --- [aerolineaapi] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-05-20T21:53:06.435-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : HHH000247: ErrorCode: 0, SQLState: 00000
-2026-05-20T21:53:06.436-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : no existe la restricción «ukgd4tfxkvrt29mh05mkukfx6qv» en la relación «clientes», omitiendo
-2026-05-20T21:53:06.441-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : HHH000247: ErrorCode: 0, SQLState: 00000
-2026-05-20T21:53:06.442-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : no existe la restricción «ukip64u7ydgv41unt5emvqg4ony» en la relación «reservas», omitiendo
-2026-05-20T21:53:06.449-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : HHH000247: ErrorCode: 0, SQLState: 00000
-2026-05-20T21:53:06.450-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : no existe la restricción «ukkkmwgcuij1lyv1f0190bdf3pm» en la relación «trabajadores», omitiendo
-2026-05-20T21:53:06.457-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : HHH000247: ErrorCode: 0, SQLState: 00000
-2026-05-20T21:53:06.458-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : no existe la restricción «ukefovjjo5q5jlsa0f9eoptdjly» en la relación «usuarios», omitiendo
-2026-05-20T21:53:06.464-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : HHH000247: ErrorCode: 0, SQLState: 00000
-2026-05-20T21:53:06.465-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : no existe la restricción «ukkfsp0s1tflm1cwlj8idhqsad0» en la relación «usuarios», omitiendo
-2026-05-20T21:53:06.471-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : HHH000247: ErrorCode: 0, SQLState: 00000
-2026-05-20T21:53:06.472-05:00  WARN 98013 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : no existe la restricción «ukm2dvbwfge291euvmk6vkkocao» en la relación «usuarios», omitiendo
-2026-05-20T21:53:06.549-05:00  INFO 98013 --- [aerolineaapi] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-05-20T21:53:06.822-05:00  INFO 98013 --- [aerolineaapi] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-05-20T21:53:07.241-05:00  INFO 98013 --- [aerolineaapi] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
-2026-05-20T21:53:07.244-05:00  WARN 98013 --- [aerolineaapi] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
-2026-05-20T21:53:09.470-05:00  INFO 98013 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Started AerolineaapiApplicationTests in 11.831 seconds (process running for 13.909)
-2026-05-20T21:53:10.436-05:00  INFO 98013 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-05-20T21:53:10.444-05:00  INFO 98013 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-05-20T21:53:10.509-05:00  INFO 98013 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-05-20T21:54:07.886-05:00  INFO 98369 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Starting AerolineaapiApplicationTests using Java 21.0.10 with PID 98369 (started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
-2026-05-20T21:54:07.889-05:00 DEBUG 98369 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Running with Spring Boot v4.0.6, Spring v7.0.7
-2026-05-20T21:54:07.892-05:00  INFO 98369 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : No active profile set, falling back to 1 default profile: "default"
-2026-05-20T21:54:11.088-05:00  INFO 98369 --- [aerolineaapi] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-05-20T21:54:11.253-05:00  INFO 98369 --- [aerolineaapi] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 149 ms. Found 6 JPA repository interfaces.
-2026-05-20T21:54:12.657-05:00  INFO 98369 --- [aerolineaapi] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-05-20T21:54:12.785-05:00  INFO 98369 --- [aerolineaapi] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
-2026-05-20T21:54:13.544-05:00  INFO 98369 --- [aerolineaapi] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-05-20T21:54:13.612-05:00  INFO 98369 --- [aerolineaapi] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-05-20T21:54:14.416-05:00  INFO 98369 --- [aerolineaapi] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2226fd2b
-2026-05-20T21:54:14.419-05:00  INFO 98369 --- [aerolineaapi] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-05-20T21:54:14.470-05:00  WARN 98369 --- [aerolineaapi] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-05-20T21:54:14.532-05:00  INFO 98369 --- [aerolineaapi] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-05-21T08:30:15.618-05:00  INFO 16221 --- [aerolineaapi] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T08:30:15.786-05:00  WARN 16221 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : HHH000247: ErrorCode: 0, SQLState: 00000
+2026-05-21T08:30:15.787-05:00  WARN 16221 --- [aerolineaapi] [main] org.hibernate.orm.jdbc.warn              : no existe la restricción «ukefq9wd641ci5fv1o3l8pgt68l» en la relación «aviones», omitiendo
+2026-05-21T08:30:15.859-05:00  INFO 16221 --- [aerolineaapi] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T08:30:16.113-05:00  INFO 16221 --- [aerolineaapi] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-21T08:30:16.570-05:00  INFO 16221 --- [aerolineaapi] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-21T08:30:16.571-05:00  WARN 16221 --- [aerolineaapi] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-21T08:30:22.012-05:00  INFO 16221 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Started AerolineaapiApplicationTests in 16.359 seconds (process running for 23.313)
+2026-05-21T08:30:22.027-05:00 DEBUG 16221 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:30:22.027381602
+2026-05-21T08:30:22.337-05:00  INFO 16221 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T08:30:22.342-05:00  INFO 16221 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-21T08:30:22.373-05:00  INFO 16221 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-21T08:45:27.200-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Starting AerolineaapiApplication using Java 21.0.10 with PID 17873 (/home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/target/classes started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
+2026-05-21T08:45:27.222-05:00 DEBUG 17873 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-21T08:45:27.233-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T08:45:27.533-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-21T08:45:27.538-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-21T08:45:30.791-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T08:45:30.978-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 165 ms. Found 9 JPA repository interfaces.
+2026-05-21T08:45:32.701-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-21T08:45:32.729-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T08:45:32.731-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-21T08:45:32.851-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5311 ms
+2026-05-21T08:45:33.208-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-21T08:45:33.298-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-21T08:45:34.099-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T08:45:34.147-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-21T08:45:35.045-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@66ca882f
+2026-05-21T08:45:35.053-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-21T08:45:35.238-05:00  WARN 17873 --- [aerolineaapi] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T08:45:35.425-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
 	Database driver: PostgreSQL JDBC Driver
 	Database dialect: PostgreSQLDialect
-	Database version: 18.3
+	Database version: 18.4
 	Default catalog/schema: aerolineaapi/public
 	Autocommit mode: undefined/unknown
 	Isolation level: READ_COMMITTED [default READ_COMMITTED]
@@ -67,57 +64,21 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-05-20T21:54:17.767-05:00  INFO 98369 --- [aerolineaapi] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-05-20T21:54:17.916-05:00  INFO 98369 --- [aerolineaapi] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-05-20T21:54:18.232-05:00  INFO 98369 --- [aerolineaapi] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-05-20T21:54:18.771-05:00  INFO 98369 --- [aerolineaapi] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
-2026-05-20T21:54:18.773-05:00  WARN 98369 --- [aerolineaapi] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
-2026-05-20T21:54:21.405-05:00  INFO 98369 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Started AerolineaapiApplicationTests in 14.719 seconds (process running for 26.316)
-2026-05-20T21:54:21.620-05:00  INFO 98369 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-05-20T21:54:21.624-05:00  INFO 98369 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-05-20T21:54:21.700-05:00  INFO 98369 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-05-20T22:08:19.680-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Starting AerolineaapiApplication using Java 21.0.10 with PID 100371 (/home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/target/classes started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
-2026-05-20T22:08:19.692-05:00 DEBUG 100371 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Running with Spring Boot v4.0.6, Spring v7.0.7
-2026-05-20T22:08:19.696-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : No active profile set, falling back to 1 default profile: "default"
-2026-05-20T22:08:19.983-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2026-05-20T22:08:19.985-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2026-05-20T22:08:22.999-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-05-20T22:08:23.164-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 141 ms. Found 6 JPA repository interfaces.
-2026-05-20T22:08:24.973-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-05-20T22:08:24.998-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-05-20T22:08:24.999-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
-2026-05-20T22:08:25.082-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5096 ms
-2026-05-20T22:08:25.431-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-05-20T22:08:25.515-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
-2026-05-20T22:08:26.523-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-05-20T22:08:26.586-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-05-20T22:08:27.222-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@477f0476
-2026-05-20T22:08:27.225-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-05-20T22:08:27.286-05:00  WARN 100371 --- [aerolineaapi] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-05-20T22:08:27.320-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
-	Database driver: PostgreSQL JDBC Driver
-	Database dialect: PostgreSQLDialect
-	Database version: 18.3
-	Default catalog/schema: aerolineaapi/public
-	Autocommit mode: undefined/unknown
-	Isolation level: READ_COMMITTED [default READ_COMMITTED]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-05-20T22:08:29.807-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-05-20T22:08:29.966-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-05-20T22:08:30.183-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-05-20T22:08:30.649-05:00 DEBUG 100371 --- [aerolineaapi] [restartedMain] c.g.d.a.s.JwtAuthenticationFilter        : Filter 'jwtAuthenticationFilter' configured for use
-2026-05-20T22:08:30.770-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
-2026-05-20T22:08:30.771-05:00  WARN 100371 --- [aerolineaapi] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
-2026-05-20T22:08:33.158-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-05-20T22:08:33.176-05:00  INFO 100371 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Started AerolineaapiApplication in 15.456 seconds (process running for 17.347)
-2026-05-20T22:08:50.410-05:00  INFO 100371 --- [aerolineaapi] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-05-20T22:08:50.410-05:00  INFO 100371 --- [aerolineaapi] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-05-20T22:08:50.414-05:00  INFO 100371 --- [aerolineaapi] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
-2026-05-20T22:08:53.218-05:00 ERROR 100371 --- [aerolineaapi] [http-nio-8080-exec-4] c.g.d.a.handler.GlobalExceptionHandler   : Excepción interna del servidor no controlada
+2026-05-21T08:45:38.359-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T08:45:38.556-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T08:45:38.723-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-21T08:45:39.153-05:00 DEBUG 17873 --- [aerolineaapi] [restartedMain] c.g.d.a.s.JwtAuthenticationFilter        : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-21T08:45:39.282-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-21T08:45:39.284-05:00  WARN 17873 --- [aerolineaapi] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-21T08:45:43.506-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-21T08:45:43.527-05:00  INFO 17873 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Started AerolineaapiApplication in 18.298 seconds (process running for 19.972)
+2026-05-21T08:45:43.554-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:45:43.554186957
+2026-05-21T08:46:43.521-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:46:43.521963422
+2026-05-21T08:47:43.521-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:47:43.521707498
+2026-05-21T08:47:55.013-05:00  INFO 17873 --- [aerolineaapi] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-21T08:47:55.014-05:00  INFO 17873 --- [aerolineaapi] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-21T08:47:55.016-05:00  INFO 17873 --- [aerolineaapi] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-21T08:47:57.116-05:00 ERROR 17873 --- [aerolineaapi] [http-nio-8080-exec-5] c.g.d.a.handler.GlobalExceptionHandler   : Excepción interna del servidor no controlada
 
 jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)'
 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:978) ~[spring-webmvc-7.0.7.jar:7.0.7]
@@ -241,8 +202,12 @@ Caused by: java.lang.NoSuchMethodError: 'void org.springframework.web.method.Con
 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.7.jar:7.0.7]
 	... 85 common frames omitted
 
-2026-05-20T22:08:53.397-05:00  WARN 100371 --- [aerolineaapi] [http-nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)']
-2026-05-20T22:09:12.008-05:00 ERROR 100371 --- [aerolineaapi] [http-nio-8080-exec-10] c.g.d.a.handler.GlobalExceptionHandler   : Excepción interna del servidor no controlada
+2026-05-21T08:47:57.237-05:00  WARN 17873 --- [aerolineaapi] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)']
+2026-05-21T08:48:43.521-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:48:43.521938383
+2026-05-21T08:49:43.521-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:49:43.521631813
+2026-05-21T08:50:43.521-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:50:43.521675109
+2026-05-21T08:51:43.521-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:51:43.521558307
+2026-05-21T08:52:21.170-05:00 ERROR 17873 --- [aerolineaapi] [http-nio-8080-exec-5] c.g.d.a.handler.GlobalExceptionHandler   : Excepción interna del servidor no controlada
 
 jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)'
 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:978) ~[spring-webmvc-7.0.7.jar:7.0.7]
@@ -366,9 +331,566 @@ Caused by: java.lang.NoSuchMethodError: 'void org.springframework.web.method.Con
 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.7.jar:7.0.7]
 	... 85 common frames omitted
 
-2026-05-20T22:09:12.015-05:00  WARN 100371 --- [aerolineaapi] [http-nio-8080-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)']
-2026-05-20T22:18:57.223-05:00  INFO 100371 --- [aerolineaapi] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-05-20T22:18:57.231-05:00  INFO 100371 --- [aerolineaapi] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-05-20T22:18:57.253-05:00  INFO 100371 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-05-20T22:18:57.259-05:00  INFO 100371 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-05-20T22:18:57.313-05:00  INFO 100371 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-21T08:52:21.213-05:00  WARN 17873 --- [aerolineaapi] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [jakarta.servlet.ServletException: Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)']
+2026-05-21T08:52:43.522-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:52:43.522177353
+2026-05-21T08:53:43.521-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:53:43.521634703
+2026-05-21T08:54:43.523-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:54:43.523938265
+2026-05-21T08:55:43.521-05:00 DEBUG 17873 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T08:55:43.521887986
+2026-05-21T08:55:45.082-05:00  INFO 17873 --- [aerolineaapi] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-21T08:55:45.104-05:00  INFO 17873 --- [aerolineaapi] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-21T08:55:45.151-05:00  INFO 17873 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T08:55:45.182-05:00  INFO 17873 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-21T08:55:45.257-05:00  INFO 17873 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-21T09:09:57.731-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Starting AerolineaapiApplication using Java 21.0.10 with PID 21555 (/home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/target/classes started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
+2026-05-21T09:09:57.743-05:00 DEBUG 21555 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-21T09:09:57.748-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T09:09:57.926-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-21T09:09:57.928-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-21T09:10:00.974-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T09:10:01.216-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 219 ms. Found 9 JPA repository interfaces.
+2026-05-21T09:10:03.983-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-21T09:10:04.095-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T09:10:04.096-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-21T09:10:04.199-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6269 ms
+2026-05-21T09:10:04.664-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-21T09:10:04.755-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-21T09:10:05.757-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T09:10:05.830-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-21T09:10:06.653-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3254edce
+2026-05-21T09:10:06.656-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-21T09:10:06.715-05:00  WARN 21555 --- [aerolineaapi] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T09:10:06.770-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: aerolineaapi/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-21T09:10:09.775-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T09:10:10.171-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:10:10.440-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-21T09:10:11.052-05:00 DEBUG 21555 --- [aerolineaapi] [restartedMain] c.g.d.a.s.JwtAuthenticationFilter        : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-21T09:10:11.199-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-21T09:10:11.201-05:00  WARN 21555 --- [aerolineaapi] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-21T09:10:17.193-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-21T09:10:17.217-05:00  INFO 21555 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Started AerolineaapiApplication in 21.689 seconds (process running for 23.879)
+2026-05-21T09:10:17.226-05:00  WARN 21555 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-21T09:10:17.227-05:00  WARN 21555 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-21T09:10:17.247-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:10:17.246930276
+2026-05-21T09:10:25.727-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-21T09:10:25.730-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-21T09:10:25.737-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-05-21T09:10:35.625-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-7] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 7992 ms
+2026-05-21T09:11:17.216-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:11:17.216583635
+2026-05-21T09:12:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:12:17.213674703
+2026-05-21T09:13:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:13:17.213695071
+2026-05-21T09:14:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:14:17.213471092
+2026-05-21T09:15:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:15:17.213551981
+2026-05-21T09:16:03.220-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-2] c.g.d.a.service.impl.AuthServiceImpl     : Intento de inicio de sesión para el usuario: admin
+2026-05-21T09:16:03.755-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-2] c.g.d.a.service.impl.AuthServiceImpl     : Fallo de autenticación para usuario: admin. Razón: Bad credentials
+2026-05-21T09:16:03.764-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-2] c.g.d.a.handler.GlobalExceptionHandler   : No autorizado: Credenciales de inicio de sesión inválidas - Ruta: /auth/login
+2026-05-21T09:16:03.789-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.generation.daniel.aerolineaapi.exception.UnauthorizedException: Credenciales de inicio de sesión inválidas]
+2026-05-21T09:16:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:16:17.213617558
+2026-05-21T09:17:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:17:17.213928262
+2026-05-21T09:18:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:18:17.213928998
+2026-05-21T09:19:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:19:17.213952438
+2026-05-21T09:20:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:20:17.213657222
+2026-05-21T09:21:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:21:17.213443002
+2026-05-21T09:22:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:22:17.213667125
+2026-05-21T09:23:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:23:17.213647623
+2026-05-21T09:24:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:24:17.213563735
+2026-05-21T09:25:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:25:17.213487936
+2026-05-21T09:25:53.673-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-7] c.g.d.a.service.impl.AuthServiceImpl     : Intento de inicio de sesión para el usuario: admin
+2026-05-21T09:25:53.817-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-7] c.g.d.a.service.impl.AuthServiceImpl     : Fallo de autenticación para usuario: admin. Razón: Bad credentials
+2026-05-21T09:25:53.824-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-7] c.g.d.a.handler.GlobalExceptionHandler   : No autorizado: Credenciales de inicio de sesión inválidas - Ruta: /auth/login
+2026-05-21T09:25:53.826-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.generation.daniel.aerolineaapi.exception.UnauthorizedException: Credenciales de inicio de sesión inválidas]
+2026-05-21T09:26:06.648-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-8] c.g.d.a.service.impl.AuthServiceImpl     : Solicitud de refresco de token JWT
+2026-05-21T09:26:06.856-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-8] c.g.d.a.service.impl.AuthServiceImpl     : Fallo al refrescar token JWT: Invalid compact JWT string: Compact JWSs must contain exactly 2 period characters, and compact JWEs must contain exactly 4.  Found: 3
+2026-05-21T09:26:06.858-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-8] c.g.d.a.handler.GlobalExceptionHandler   : No autorizado: No se pudo refrescar el token de acceso: Invalid compact JWT string: Compact JWSs must contain exactly 2 period characters, and compact JWEs must contain exactly 4.  Found: 3 - Ruta: /auth/refresh
+2026-05-21T09:26:06.861-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.generation.daniel.aerolineaapi.exception.UnauthorizedException: No se pudo refrescar el token de acceso: Invalid compact JWT string: Compact JWSs must contain exactly 2 period characters, and compact JWEs must contain exactly 4.  Found: 3]
+2026-05-21T09:26:08.107-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-9] c.g.d.a.service.impl.AuthServiceImpl     : Solicitud de refresco de token JWT
+2026-05-21T09:26:08.108-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-9] c.g.d.a.service.impl.AuthServiceImpl     : Fallo al refrescar token JWT: Invalid compact JWT string: Compact JWSs must contain exactly 2 period characters, and compact JWEs must contain exactly 4.  Found: 3
+2026-05-21T09:26:08.109-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-9] c.g.d.a.handler.GlobalExceptionHandler   : No autorizado: No se pudo refrescar el token de acceso: Invalid compact JWT string: Compact JWSs must contain exactly 2 period characters, and compact JWEs must contain exactly 4.  Found: 3 - Ruta: /auth/refresh
+2026-05-21T09:26:08.111-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.generation.daniel.aerolineaapi.exception.UnauthorizedException: No se pudo refrescar el token de acceso: Invalid compact JWT string: Compact JWSs must contain exactly 2 period characters, and compact JWEs must contain exactly 4.  Found: 3]
+2026-05-21T09:26:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:26:17.213456053
+2026-05-21T09:27:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:27:17.213892599
+2026-05-21T09:28:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:28:17.213599648
+2026-05-21T09:29:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:29:17.213711896
+2026-05-21T09:30:17.214-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:30:17.214034144
+2026-05-21T09:31:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:31:17.213845888
+2026-05-21T09:31:59.482-05:00  INFO 21555 --- [aerolineaapi] [http-nio-8080-exec-1] c.g.d.a.service.impl.AuthServiceImpl     : Intento de inicio de sesión para el usuario: admin
+2026-05-21T09:31:59.591-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-1] c.g.d.a.service.impl.AuthServiceImpl     : Fallo de autenticación para usuario: admin. Razón: Bad credentials
+2026-05-21T09:31:59.593-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-1] c.g.d.a.handler.GlobalExceptionHandler   : No autorizado: Credenciales de inicio de sesión inválidas - Ruta: /auth/login
+2026-05-21T09:31:59.595-05:00  WARN 21555 --- [aerolineaapi] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.generation.daniel.aerolineaapi.exception.UnauthorizedException: Credenciales de inicio de sesión inválidas]
+2026-05-21T09:32:17.215-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:32:17.215627031
+2026-05-21T09:33:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:33:17.213405996
+2026-05-21T09:34:17.213-05:00 DEBUG 21555 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:34:17.213563236
+2026-05-21T09:34:29.835-05:00  INFO 21555 --- [aerolineaapi] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-21T09:34:29.842-05:00  INFO 21555 --- [aerolineaapi] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-21T09:34:29.869-05:00  INFO 21555 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:34:29.878-05:00  INFO 21555 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-21T09:34:29.908-05:00  INFO 21555 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-21T09:34:34.019-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Starting AerolineaapiApplication using Java 21.0.10 with PID 23849 (/home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/target/classes started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
+2026-05-21T09:34:34.027-05:00 DEBUG 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-21T09:34:34.030-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T09:34:34.281-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-21T09:34:34.284-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-21T09:34:36.743-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T09:34:36.909-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 151 ms. Found 9 JPA repository interfaces.
+2026-05-21T09:34:38.487-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-21T09:34:38.518-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T09:34:38.519-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-21T09:34:38.596-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4311 ms
+2026-05-21T09:34:38.919-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-21T09:34:39.011-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-21T09:34:39.679-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T09:34:39.720-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-21T09:34:40.379-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@71ce28aa
+2026-05-21T09:34:40.381-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-21T09:34:40.414-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T09:34:40.447-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: aerolineaapi/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-21T09:34:42.663-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T09:34:42.798-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:34:43.030-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-21T09:34:43.449-05:00 DEBUG 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.s.JwtAuthenticationFilter        : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-21T09:34:43.544-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-21T09:34:43.546-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-21T09:34:47.031-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-21T09:34:47.052-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Started AerolineaapiApplication in 14.317 seconds (process running for 15.558)
+2026-05-21T09:34:47.057-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-21T09:34:47.057-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-21T09:34:47.071-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:34:47.071116574
+2026-05-21T09:34:58.996-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-21T09:34:58.997-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-21T09:34:59.000-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-21T09:34:59.313-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-1] c.g.d.a.service.impl.AuthServiceImpl     : Intento de inicio de sesión para el usuario: admin
+2026-05-21T09:34:59.609-05:00  WARN 23849 --- [aerolineaapi] [http-nio-8080-exec-1] c.g.d.a.service.impl.AuthServiceImpl     : Fallo de autenticación para usuario: admin. Razón: Bad credentials
+2026-05-21T09:34:59.630-05:00  WARN 23849 --- [aerolineaapi] [http-nio-8080-exec-1] c.g.d.a.handler.GlobalExceptionHandler   : No autorizado: Credenciales de inicio de sesión inválidas - Ruta: /auth/login
+2026-05-21T09:34:59.770-05:00  WARN 23849 --- [aerolineaapi] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.generation.daniel.aerolineaapi.exception.UnauthorizedException: Credenciales de inicio de sesión inválidas]
+2026-05-21T09:35:46.016-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-2] c.g.d.a.service.impl.AuthServiceImpl     : Registrando nuevo cliente desde endpoint de autenticación con username: carlosg
+2026-05-21T09:35:46.292-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-2] c.g.d.a.service.impl.AuthServiceImpl     : Cliente registrado con éxito en base de datos. ID: 1
+2026-05-21T09:35:47.049-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:35:47.049116313
+2026-05-21T09:36:47.050-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:36:47.050857961
+2026-05-21T09:36:52.303-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-4] c.g.d.a.service.impl.AuthServiceImpl     : Intento de inicio de sesión para el usuario: carlosg
+2026-05-21T09:36:52.489-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-4] c.g.d.a.service.impl.AuthServiceImpl     : Inicio de sesión exitoso para: carlosg
+2026-05-21T09:37:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:37:47.048621457
+2026-05-21T09:37:56.093-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-6] c.g.d.a.service.impl.VueloServiceImpl    : Listando todos los vuelos
+2026-05-21T09:38:12.316-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-7] c.g.d.a.service.impl.VueloServiceImpl    : Listando todos los vuelos
+2026-05-21T09:38:47.049-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:38:47.049095636
+2026-05-21T09:39:47.049-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:39:47.049221839
+2026-05-21T09:40:47.049-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:40:47.049419785
+2026-05-21T09:41:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:41:47.048950737
+2026-05-21T09:42:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:42:47.048831590
+2026-05-21T09:43:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:43:47.048954052
+2026-05-21T09:44:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:44:47.048834919
+2026-05-21T09:45:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:45:47.048859038
+2026-05-21T09:46:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:46:47.048793889
+2026-05-21T09:47:47.052-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:47:47.052865609
+2026-05-21T09:48:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:48:47.048862922
+2026-05-21T09:49:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:49:47.048962108
+2026-05-21T09:50:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:50:47.048872360
+2026-05-21T09:51:47.052-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:51:47.052753969
+2026-05-21T09:52:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:52:47.048951267
+2026-05-21T09:53:47.050-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:53:47.050009555
+2026-05-21T09:54:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:54:47.048968690
+2026-05-21T09:55:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:55:47.048802137
+2026-05-21T09:56:47.051-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:56:47.051096847
+2026-05-21T09:57:47.048-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:57:47.048736692
+2026-05-21T09:57:57.829-05:00  INFO 23849 --- [aerolineaapi] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 94 class path changes (0 additions, 93 deletions, 1 modification)
+2026-05-21T09:57:57.841-05:00  INFO 23849 --- [aerolineaapi] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-21T09:57:57.854-05:00  INFO 23849 --- [aerolineaapi] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-21T09:57:57.889-05:00  INFO 23849 --- [aerolineaapi] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:57:57.906-05:00  INFO 23849 --- [aerolineaapi] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-21T09:57:57.980-05:00  INFO 23849 --- [aerolineaapi] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-21T09:57:58.550-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Starting AerolineaapiApplication using Java 21.0.10 with PID 23849 (/home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/target/classes started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
+2026-05-21T09:57:58.554-05:00 DEBUG 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-21T09:57:58.556-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T09:57:59.542-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T09:57:59.552-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
+2026-05-21T09:58:00.004-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-21T09:58:00.011-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T09:58:00.012-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-21T09:58:00.069-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1508 ms
+2026-05-21T09:58:00.182-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-21T09:58:00.252-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T09:58:00.262-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-05-21T09:58:00.372-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@70017ddc
+2026-05-21T09:58:00.373-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-05-21T09:58:00.396-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T09:58:00.414-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: aerolineaapi/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-21T09:58:00.636-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T09:58:00.642-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:58:01.778-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: e73a10a3-7279-45bd-8d2b-215eef8de07d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-21T09:58:01.855-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-05-21T09:58:02.160-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-21T09:58:02.183-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Started AerolineaapiApplication in 3.821 seconds (process running for 1410.689)
+2026-05-21T09:58:02.185-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-21T09:58:02.186-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-21T09:58:02.192-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+   ServletWebSecurityAutoConfiguration.EnableWebSecurityConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+      - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ServletWebSecurityAutoConfiguration.SecurityFilterChainConfiguration matched:
+      - AllNestedConditions 2 matched 0 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) did not find any beans; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ModelCondition @ConditionalOnProperty (spring.task.execution.mode=force) did not find property 'spring.task.execution.mode'; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ExecutorBeanCondition @ConditionalOnMissingBean (types: java.util.concurrent.Executor; SearchStrategy: all) did not find any beans (TaskExecutorConfigurations.OnExecutorCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutor matched:
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   UserDetailsServiceAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.authentication.AuthenticationManager' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - AnyNestedCondition 1 matched 2 did not; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.PasswordConfigured @ConditionalOnProperty (spring.security.user.password) did not find property 'spring.security.user.password'; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.NameConfigured @ConditionalOnProperty (spring.security.user.name) did not find property 'spring.security.user.name'; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.MissingAlternative @ConditionalOnMissingClass did not find unwanted classes 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository', 'org.springframework.security.oauth2.server.resource.introspection.OpaqueTokenIntrospector', 'org.springframework.security.saml2.provider.service.registration.RelyingPartyRegistrationRepository' (MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured)
+      - @ConditionalOnMissingBean (types: org.springframework.security.authentication.AuthenticationManager,org.springframework.security.authentication.AuthenticationProvider,org.springframework.security.core.userdetails.UserDetailsService,org.springframework.security.authentication.AuthenticationManagerResolver,org.springframework.security.oauth2.jwt.JwtDecoder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   TaskExecutorConfigurations.AsyncConfigurerWrapperConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans of type org.springframework.scheduling.annotation.AsyncConfigurer (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutorVirtualThreads:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   TaskSchedulingAutoConfiguration#scheduledBeanLazyInitializationExcludeFilter:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.scheduling.config.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.scheduling.config.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2026-05-21T09:58:09.623-05:00  INFO 23849 --- [aerolineaapi] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 94 class path changes (94 additions, 0 deletions, 0 modifications)
+2026-05-21T09:58:09.627-05:00  INFO 23849 --- [aerolineaapi] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-21T09:58:09.631-05:00  INFO 23849 --- [aerolineaapi] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-21T09:58:09.640-05:00  INFO 23849 --- [aerolineaapi] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:58:09.641-05:00  INFO 23849 --- [aerolineaapi] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-05-21T09:58:09.676-05:00  INFO 23849 --- [aerolineaapi] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-05-21T09:58:10.210-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Starting AerolineaapiApplication using Java 21.0.10 with PID 23849 (/home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/target/classes started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
+2026-05-21T09:58:10.213-05:00 DEBUG 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-21T09:58:10.215-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T09:58:10.958-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T09:58:11.050-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 88 ms. Found 9 JPA repository interfaces.
+2026-05-21T09:58:11.859-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-21T09:58:11.866-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T09:58:11.869-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-21T09:58:11.931-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1705 ms
+2026-05-21T09:58:12.235-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-21T09:58:12.464-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T09:58:12.477-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-05-21T09:58:12.582-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@191efcac
+2026-05-21T09:58:12.583-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-05-21T09:58:12.610-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T09:58:12.630-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: aerolineaapi/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-21T09:58:13.578-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T09:58:13.700-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:58:13.973-05:00 DEBUG 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.s.JwtAuthenticationFilter        : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-21T09:58:14.113-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-21T09:58:14.115-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-21T09:58:15.345-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-21T09:58:15.362-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Started AerolineaapiApplication in 5.334 seconds (process running for 1423.868)
+2026-05-21T09:58:15.364-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:58:15.364110873
+2026-05-21T09:58:15.452-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.config.DataInitializer           : Iniciando inicialización de datos sembrados (seeding)...
+2026-05-21T09:58:15.641-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.config.DataInitializer           : Usuario Administrador inicial sembrado con éxito!
+2026-05-21T09:58:15.644-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] c.g.d.a.config.DataInitializer           : Credenciales -> Username: admin | Password: Admin123*
+2026-05-21T09:58:15.645-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-21T09:58:15.645-05:00  WARN 23849 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-21T09:58:15.651-05:00  INFO 23849 --- [aerolineaapi] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+   TaskSchedulingAutoConfiguration#scheduledBeanLazyInitializationExcludeFilter matched:
+      - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) found bean 'org.springframework.scheduling.config.internalScheduledAnnotationProcessor' (OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration matched:
+      - @ConditionalOnBean (names: org.springframework.scheduling.config.internalScheduledAnnotationProcessor; SearchStrategy: all) found bean 'org.springframework.scheduling.config.internalScheduledAnnotationProcessor'; @ConditionalOnMissingBean (types: org.springframework.scheduling.TaskScheduler,java.util.concurrent.ScheduledExecutorService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration#taskScheduler matched:
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+
+Negative matches:
+-----------------
+
+   ServletWebSecurityAutoConfiguration.EnableWebSecurityConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) found beans named springSecurityFilterChain (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+
+   ServletWebSecurityAutoConfiguration.SecurityFilterChainConfiguration:
+      Did not match:
+         - AllNestedConditions 1 matched 1 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) found beans of type 'org.springframework.security.web.SecurityFilterChain' securityFilterChain; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ModelCondition @ConditionalOnProperty (spring.task.execution.mode=force) did not find property 'spring.task.execution.mode'; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ExecutorBeanCondition @ConditionalOnMissingBean (types: java.util.concurrent.Executor; SearchStrategy: all) found beans of type 'java.util.concurrent.Executor' taskExecutor (TaskExecutorConfigurations.OnExecutorCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration#taskSchedulerVirtualThreads:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   UserDetailsServiceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.security.authentication.AuthenticationManager,org.springframework.security.authentication.AuthenticationProvider,org.springframework.security.core.userdetails.UserDetailsService,org.springframework.security.authentication.AuthenticationManagerResolver,org.springframework.security.oauth2.jwt.JwtDecoder; SearchStrategy: all) found beans of type 'org.springframework.security.authentication.AuthenticationManager' authenticationManager and found beans of type 'org.springframework.security.core.userdetails.UserDetailsService' customUserDetailsService and found beans of type 'org.springframework.security.authentication.AuthenticationProvider' authenticationProvider (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.authentication.AuthenticationManager' (OnClassCondition)
+         - found 'session' scope (OnWebApplicationCondition)
+         - AnyNestedCondition 1 matched 2 did not; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.PasswordConfigured @ConditionalOnProperty (spring.security.user.password) did not find property 'spring.security.user.password'; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.NameConfigured @ConditionalOnProperty (spring.security.user.name) did not find property 'spring.security.user.name'; NestedCondition on MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured.MissingAlternative @ConditionalOnMissingClass did not find unwanted classes 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository', 'org.springframework.security.oauth2.server.resource.introspection.OpaqueTokenIntrospector', 'org.springframework.security.saml2.provider.service.registration.RelyingPartyRegistrationRepository' (MissingAlternativeUserDetailsManagerOrUserPropertiesConfigured)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2026-05-21T09:58:20.379-05:00  INFO 27417 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Starting AerolineaapiApplicationTests using Java 21.0.10 with PID 27417 (started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
+2026-05-21T09:58:20.382-05:00 DEBUG 27417 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-21T09:58:20.384-05:00  INFO 27417 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T09:58:22.483-05:00  INFO 27417 --- [aerolineaapi] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T09:58:22.619-05:00  INFO 27417 --- [aerolineaapi] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 120 ms. Found 9 JPA repository interfaces.
+2026-05-21T09:58:23.764-05:00  INFO 27417 --- [aerolineaapi] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-21T09:58:23.865-05:00  INFO 27417 --- [aerolineaapi] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-21T09:58:24.373-05:00  INFO 27417 --- [aerolineaapi] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T09:58:24.434-05:00  INFO 27417 --- [aerolineaapi] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-21T09:58:25.169-05:00  INFO 27417 --- [aerolineaapi] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@30e734a1
+2026-05-21T09:58:25.172-05:00  INFO 27417 --- [aerolineaapi] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-21T09:58:25.238-05:00  WARN 27417 --- [aerolineaapi] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T09:58:25.296-05:00  INFO 27417 --- [aerolineaapi] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: aerolineaapi/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-21T09:58:27.790-05:00  INFO 27417 --- [aerolineaapi] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T09:58:27.961-05:00  INFO 27417 --- [aerolineaapi] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:58:28.189-05:00  INFO 27417 --- [aerolineaapi] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-21T09:58:28.825-05:00  INFO 27417 --- [aerolineaapi] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-21T09:58:28.830-05:00  WARN 27417 --- [aerolineaapi] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-21T09:58:34.594-05:00  INFO 27417 --- [aerolineaapi] [main] c.g.d.a.AerolineaapiApplicationTests     : Started AerolineaapiApplicationTests in 15.04 seconds (process running for 22.456)
+2026-05-21T09:58:34.661-05:00 DEBUG 27417 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:58:34.661497820
+2026-05-21T09:58:35.003-05:00  INFO 27417 --- [aerolineaapi] [main] c.g.d.a.config.DataInitializer           : El usuario admin ya existe, omitiendo siembra inicial.
+2026-05-21T09:58:35.009-05:00  WARN 27417 --- [aerolineaapi] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-21T09:58:35.009-05:00  WARN 27417 --- [aerolineaapi] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-21T09:58:35.240-05:00  INFO 27417 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T09:58:35.247-05:00  INFO 27417 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-21T09:58:35.296-05:00  INFO 27417 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-21T09:59:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T09:59:15.356740597
+2026-05-21T09:59:59.255-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-21T09:59:59.255-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-21T09:59:59.265-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-05-21T10:00:08.612-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-7] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 6969 ms
+2026-05-21T10:00:15.357-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:00:15.356994600
+2026-05-21T10:00:18.941-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-8] c.g.d.a.service.impl.AuthServiceImpl     : Intento de inicio de sesión para el usuario: admin
+2026-05-21T10:00:19.187-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-8] c.g.d.a.service.impl.AuthServiceImpl     : Inicio de sesión exitoso para: admin
+2026-05-21T10:00:46.960-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-9] c.g.d.a.service.impl.ReservaServiceImpl  : Listando todas las reservas
+2026-05-21T10:01:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:01:15.356592786
+2026-05-21T10:02:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:02:15.356586036
+2026-05-21T10:02:31.007-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-4] c.g.d.a.service.impl.ClienteServiceImpl  : Listando todos los clientes
+2026-05-21T10:03:07.043-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-5] c.g.d.a.service.impl.ClienteServiceImpl  : Listando todos los clientes
+2026-05-21T10:03:15.357-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:03:15.357823665
+2026-05-21T10:03:15.428-05:00  INFO 23849 --- [aerolineaapi] [http-nio-8080-exec-6] c.g.d.a.service.impl.ClienteServiceImpl  : Creando nuevo cliente con username: carlosg
+2026-05-21T10:03:15.435-05:00  WARN 23849 --- [aerolineaapi] [http-nio-8080-exec-6] c.g.d.a.handler.GlobalExceptionHandler   : Conflicto de datos: El nombre de usuario 'carlosg' ya está registrado - Ruta: /clientes
+2026-05-21T10:03:15.440-05:00  WARN 23849 --- [aerolineaapi] [http-nio-8080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.generation.daniel.aerolineaapi.exception.ConflictException: El nombre de usuario 'carlosg' ya está registrado]
+2026-05-21T10:04:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:04:15.356584142
+2026-05-21T10:05:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:05:15.356709300
+2026-05-21T10:06:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:06:15.356608767
+2026-05-21T10:07:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:07:15.356894181
+2026-05-21T10:08:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:08:15.356568761
+2026-05-21T10:09:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:09:15.356580384
+2026-05-21T10:10:15.357-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:10:15.357045361
+2026-05-21T10:11:15.356-05:00 DEBUG 23849 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T10:11:15.356645179
+2026-05-21T10:11:42.485-05:00  INFO 23849 --- [aerolineaapi] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-21T10:11:42.487-05:00  INFO 23849 --- [aerolineaapi] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-21T10:11:42.493-05:00  INFO 23849 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T10:11:42.494-05:00  INFO 23849 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-05-21T10:11:42.506-05:00  INFO 23849 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-05-21T22:25:20.454-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Starting AerolineaapiApplication using Java 21.0.10 with PID 9428 (/home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi/target/classes started by daniel in /home/daniel/Documentos/Generation/JavaWeb/proyects/aerolineaapi)
+2026-05-21T22:25:20.465-05:00 DEBUG 9428 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-21T22:25:20.466-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-05-21T22:25:20.640-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-21T22:25:20.641-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-21T22:25:22.969-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-21T22:25:23.324-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 293 ms. Found 9 JPA repository interfaces.
+2026-05-21T22:25:24.778-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-21T22:25:24.801-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-21T22:25:24.801-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-21T22:25:24.861-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4217 ms
+2026-05-21T22:25:25.166-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-21T22:25:25.247-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-21T22:25:25.924-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-21T22:25:25.974-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-21T22:25:26.623-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@ead71d6
+2026-05-21T22:25:26.625-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-21T22:25:26.696-05:00  WARN 9428 --- [aerolineaapi] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-21T22:25:26.728-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/aerolineaapi]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: aerolineaapi/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-21T22:25:28.457-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-21T22:25:28.587-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T22:25:28.708-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-21T22:25:29.187-05:00 DEBUG 9428 --- [aerolineaapi] [restartedMain] c.g.d.a.s.JwtAuthenticationFilter        : Filter 'jwtAuthenticationFilter' configured for use
+2026-05-21T22:25:29.304-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-21T22:25:29.305-05:00  WARN 9428 --- [aerolineaapi] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-21T22:25:32.901-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-21T22:25:32.926-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] c.g.d.a.AerolineaapiApplication          : Started AerolineaapiApplication in 13.559 seconds (process running for 14.697)
+2026-05-21T22:25:32.949-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:25:32.949435347
+2026-05-21T22:25:33.212-05:00  INFO 9428 --- [aerolineaapi] [restartedMain] c.g.d.a.config.DataInitializer           : El usuario admin ya existe, omitiendo siembra inicial.
+2026-05-21T22:25:33.214-05:00  WARN 9428 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-21T22:25:33.217-05:00  WARN 9428 --- [aerolineaapi] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-21T22:25:46.197-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-21T22:25:46.198-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-21T22:25:46.201-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-21T22:25:50.168-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 2800 ms
+2026-05-21T22:25:59.325-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-2] c.g.d.a.service.impl.AuthServiceImpl     : Intento de inicio de sesión para el usuario: admin
+2026-05-21T22:25:59.692-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-2] c.g.d.a.service.impl.AuthServiceImpl     : Inicio de sesión exitoso para: admin
+2026-05-21T22:26:32.917-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:26:32.917807503
+2026-05-21T22:27:07.764-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-9] c.g.d.a.s.impl.TipoAvionServiceImpl      : Creando nuevo tipo de avión: Boeing - Boeing 737-800
+2026-05-21T22:27:09.667-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-1] c.g.d.a.s.impl.TipoAvionServiceImpl      : Creando nuevo tipo de avión: Boeing - Boeing 737-800
+2026-05-21T22:27:31.155-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-10] c.g.d.a.s.impl.TipoAvionServiceImpl      : Listando todos los tipos de aviones
+2026-05-21T22:27:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:27:32.920032146
+2026-05-21T22:27:55.572-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-2] c.g.d.a.service.impl.AvionServiceImpl    : Listando todos los aviones
+2026-05-21T22:28:03.001-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-3] c.g.d.a.service.impl.AvionServiceImpl    : Listando todos los aviones
+2026-05-21T22:28:28.190-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-4] c.g.d.a.service.impl.AvionServiceImpl    : Registrando nuevo avión con matrícula: HK-5432
+2026-05-21T22:28:28.510-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-4] c.g.d.a.service.impl.AvionServiceImpl    : Avión guardado exitosamente con ID: 1 y 160 asientos generados
+2026-05-21T22:28:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:28:32.920127209
+2026-05-21T22:28:38.128-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-5] c.g.d.a.service.impl.AvionServiceImpl    : Registrando nuevo avión con matrícula: HK-5432
+2026-05-21T22:28:38.137-05:00  WARN 9428 --- [aerolineaapi] [http-nio-8080-exec-5] c.g.d.a.handler.GlobalExceptionHandler   : Conflicto de datos: Ya existe un avión registrado con la matrícula: HK-5432 - Ruta: /aviones
+2026-05-21T22:28:38.143-05:00  WARN 9428 --- [aerolineaapi] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.generation.daniel.aerolineaapi.exception.ConflictException: Ya existe un avión registrado con la matrícula: HK-5432]
+2026-05-21T22:28:51.796-05:00  INFO 9428 --- [aerolineaapi] [http-nio-8080-exec-6] c.g.d.a.service.impl.AvionServiceImpl    : Listando todos los aviones
+2026-05-21T22:29:32.917-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:29:32.917250083
+2026-05-21T22:30:32.917-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:30:32.917078946
+2026-05-21T22:31:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:31:32.919579692
+2026-05-21T22:32:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:32:32.920078268
+2026-05-21T22:33:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:33:32.919307746
+2026-05-21T22:34:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:34:32.919839497
+2026-05-21T22:35:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:35:32.919910296
+2026-05-21T22:36:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:36:32.919490404
+2026-05-21T22:37:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:37:32.920061870
+2026-05-21T22:38:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:38:32.920233454
+2026-05-21T22:39:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:39:32.919018046
+2026-05-21T22:40:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:40:32.920339890
+2026-05-21T22:41:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:41:32.920103519
+2026-05-21T22:42:32.923-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:42:32.923359418
+2026-05-21T22:43:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:43:32.919239781
+2026-05-21T22:44:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:44:32.920839838
+2026-05-21T22:45:32.923-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:45:32.923560416
+2026-05-21T22:46:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:46:32.919364862
+2026-05-21T22:47:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:47:32.918986528
+2026-05-21T22:48:32.917-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:48:32.917182551
+2026-05-21T22:49:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:49:32.919576789
+2026-05-21T22:50:32.917-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:50:32.917605656
+2026-05-21T22:51:32.920-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:51:32.920170915
+2026-05-21T22:52:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:52:32.919085480
+2026-05-21T22:53:32.919-05:00 DEBUG 9428 --- [aerolineaapi] [scheduling-1] c.g.d.a.scheduler.ReservaScheduler       : Ejecutando limpieza de reservas expiradas. Hora actual: 2026-05-21T22:53:32.919335785
+2026-05-21T22:54:22.080-05:00  INFO 9428 --- [aerolineaapi] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-21T22:54:22.083-05:00  INFO 9428 --- [aerolineaapi] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-21T22:54:22.091-05:00  INFO 9428 --- [aerolineaapi] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-21T22:54:22.097-05:00  INFO 9428 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-21T22:54:22.114-05:00  INFO 9428 --- [aerolineaapi] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
